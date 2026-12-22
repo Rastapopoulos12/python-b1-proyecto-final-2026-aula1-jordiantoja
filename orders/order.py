@@ -8,12 +8,14 @@ class Order:
     self.products = []
 
   def add(self, product : Product):
-    #Write your code here
+    self.products.append(product)
     pass
 
   def calculateTotal(self) -> float:
-    #Write your code here
-    pass
+    total = 0
+    for p in self.products:
+      total += p.price
+    return total
   
   def show(self):    
     print("Hello : "+self.customer.describe())
